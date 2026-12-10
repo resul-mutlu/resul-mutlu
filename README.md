@@ -17,11 +17,15 @@ I'm working toward a career in **Design Verification**: writing RTL, building te
 - Moving the testbench to UVM
 
 ### Tools & skills
-- **HDL / Verification:** SystemVerilog, UVM (learning), RTL design, digital logic, computer architecture, RISC-V
+- **HDL / Verification:** SystemVerilog, UVM (learning), RTL design, digital logic
 - **Simulation:** Icarus Verilog, GTKWave
 - **Other:** Python, MATLAB, Git, Linux (WSL)
+
+### Interests
+
+RISC-V, computer architecture, CPU verification
 
 ### Languages
 Turkish (native) · English (professional) · Spanish (intermediate) · German (beginner)
 
-📫 [LinkedIn](https://www.linkedin.com/in/mutlu34/)
+📫 [LinkedIn](https://www.linkedin.com/in/mutlu34/) · [mutlu.resul@metu.edu.tr](mailto:mutlu.resul@metu.edu.tr)
